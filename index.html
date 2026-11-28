@@ -1,188 +1,144 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Abid M. Malik - Academic Profile</title>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abid M. Malik | Stony Brook University</title>
+<meta name="description" content="Abid M. Malik, Associate Professor of Teaching in Computer Science at Stony Brook University. Courses, research in HPC and compilers, and contact information.">
+<meta property="og:title" content="Abid M. Malik | Stony Brook University">
+<meta property="og:description" content="Associate Professor of Teaching, Computer Science. HPC, compilers for machine learning, LLVM/MLIR.">
+<meta property="og:type" content="website">
 <style>
-    body {
-        margin: 0;
-        font-family: "Segoe UI", Arial, sans-serif;
-        background: #f5f7fb;
-        color: #222;
-    }
-
-    /* Header */
-    .header {
-        background: #1f3b57;
-        color: white;
-        text-align: center;
-        padding: 50px 20px;
-    }
-
-    .header img {
-        width: 160px;
-        height: 160px;
-        border-radius: 50%;
-        object-fit: cover;
-        border: 4px solid white;
-    }
-
-    .header h1 {
-        margin: 15px 0 5px;
-        font-size: 36px;
-    }
-
-    .header p {
-        margin: 5px;
-        font-size: 18px;
-        opacity: 0.9;
-    }
-
-    /* Layout */
-    .container {
-        max-width: 1000px;
-        margin: 40px auto;
-        padding: 0 20px;
-    }
-
-    /* Section Title */
-    h2 {
-        border-left: 5px solid #1f3b57;
-        padding-left: 10px;
-        margin-top: 40px;
-    }
-
-    /* Card */
-    .card {
-        background: white;
-        padding: 20px;
-        margin: 15px 0;
-        border-radius: 10px;
-        box-shadow: 0 4px 10px rgba(0,0,0,0.08);
-    }
-
-    /* Links */
-    a {
-        color: #1f3b57;
-        text-decoration: none;
-        font-weight: 500;
-    }
-
-    a:hover {
-        text-decoration: underline;
-    }
-
-    /* Grid for courses/research */
-    .grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-        gap: 15px;
-    }
-
-    .tag {
-        display: inline-block;
-        background: #e8eef6;
-        padding: 5px 10px;
-        border-radius: 5px;
-        margin: 3px;
-        font-size: 13px;
-    }
-
+  :root{
+    --bg:#ffffff; --fg:#1d2330; --muted:#5b6475; --accent:#990000; --card:#f5f6f8; --border:#dde1e8;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){--bg:#12151c;--fg:#e8eaf0;--muted:#a3abbb;--accent:#ff8a80;--card:#1b2030;--border:#2c3347}
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .wrap{max-width:860px;margin:0 auto;padding:0 16px}
+  header.site{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:5}
+  header.site .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+  header.site strong{font-size:1rem}
+  nav a{margin-left:16px;text-decoration:none;font-size:.95rem}
+  nav a:hover{text-decoration:underline}
+  .hero{display:flex;gap:24px;align-items:center;padding:40px 0 16px;flex-wrap:wrap}
+  .hero img{width:160px;height:160px;border-radius:50%;object-fit:cover;border:1px solid var(--border)}
+  .hero h1{margin:0;font-size:2rem;line-height:1.2}
+  .hero p{margin:4px 0;color:var(--muted)}
+  section{padding:24px 0}
+  h2{font-size:1.35rem;margin:0 0 12px;border-bottom:2px solid var(--accent);padding-bottom:4px;display:inline-block}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px 16px}
+  .card h3{margin:0 0 4px;font-size:1.05rem}
+  .card .term{color:var(--muted);font-size:.9rem;margin:0 0 6px}
+  .card p{margin:0 0 8px;font-size:.95rem}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+  .tags li{background:var(--card);border:1px solid var(--border);border-radius:999px;padding:4px 12px;font-size:.92rem}
+  ul.links{padding-left:20px}
+  footer{border-top:1px solid var(--border);color:var(--muted);font-size:.9rem;padding:20px 0 40px;margin-top:24px}
+  @media (max-width:520px){.hero{text-align:center;justify-content:center}nav a{margin:0 10px 0 0}}
 </style>
 </head>
-
 <body>
 
-<!-- HEADER -->
-<div class="header">
-    <img src="abid_0.jpg" alt="Profile Photo">
-    <h1>Abid M. Malik</h1>
-    <p>Associate Professor of Teaching | Researcher</p>
-</div>
+<header class="site">
+  <div class="wrap">
+    <strong>Abid M. Malik</strong>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#research">Research</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
 
-<div class="container">
+<main class="wrap">
 
-    <!-- ABOUT -->
+  <div class="hero">
+    <!-- TODO: put your photo at images/profile.jpg (or change the path) -->
+    <img src="images/profile.jpg" alt="Portrait of Abid M. Malik" width="160" height="160">
+    <div>
+      <h1>Abid M. Malik</h1>
+      <p>Associate Professor of Teaching, Department of Computer Science</p>
+      <p>Stony Brook University</p>
+    </div>
+  </div>
+
+  <section id="about">
     <h2>About</h2>
-    <div class="card">
-        <p>
-            Abid Malik joined the Stony Brook University Department of Computer Science in September 2023. He earned his PhD from the University of Waterloo, Canada. With over 15 years of experience, he has been actively engaged in research on parallel programming languages, constraint programming, and compiler technology. Prior to joining Stony Brook, he worked at Brookhaven National Laboratory, the University of Houston, Rice University, INRIA (France), and the IBM Center for Advanced Studies (CAS) in Toronto, Canada. Dr. Malik's current research interests include high-performance computing, parallel programming models, and compiler optimizations targeting LLVM and MLIR frameworks.
-        </p>
-    </div>
+    <p>
+      I joined Stony Brook University in September 2023. I received my PhD from the University of Waterloo and have
+      more than 15 years of experience in research and teaching. Before Stony Brook I held positions at Brookhaven
+      National Laboratory, the University of Houston, Rice University, INRIA, and IBM CAS Toronto.
+    </p>
+    <p>
+      My current interests are high performance computing, parallel programming models, and compiler optimization
+      with LLVM and MLIR.
+    </p>
+  </section>
 
-    <!-- COURSES -->
-    <h2>Courses</h2>
+  <section id="teaching">
+    <h2>Teaching</h2>
     <div class="grid">
-
-        <div class="card">
-            <h3>CSE 220</h3>
-            <p>Programming fundamentals and problem solving.</p>
-            <a href="CSE220.html">
-                View Course →
-            </a>
-        </div>
-
-        <div class="card">
-            <h3>Scripting Languages</h3>
-            <p>Control flow, data structures, OOP, and real-world applications.</p>
-             <a href="https://www3.cs.stonybrook.edu/~ckane/spring2023/cse337/index.html" target="_blank">
-                View Course →
-            </a>
-        </div>
-
-        <div class="card">
-            <h3>Programming Languages</h3>
-            <p>Control flow, data structures, OOP, and real-world applications.</p>
-             <a href="https://www3.cs.stonybrook.edu/~ckane/spring2023/cse337/index.html" target="_blank">
-                View Course →
-            </a>
-        </div>
-
-        <div class="card">
-            <h3>Compiler Construction</h3>
-            <p>Control flow, data structures, OOP, and real-world applications.</p>
-             <a href="https://www3.cs.stonybrook.edu/~ckane/spring2023/cse337/index.html" target="_blank">
-                View Course →
-            </a>
-        </div>
-
-        <div class="card">
-            <h3>Software Engineering 416</h3>
-            <p>Control flow, data structures, OOP, and real-world applications.</p>
-             <a href="https://www3.cs.stonybrook.edu/~ckane/spring2023/cse337/index.html" target="_blank">
-                View Course →
-            </a>
-        </div>
-        
-        <div class="card">
-            <h3>HPC for Data Science</h3>
-            <p>Parallel computing, performance optimization, and large-scale systems.</p>
-        </div>
-
+      <!-- TODO: replace each href="#" with the real course page, and update the term. -->
+      <article class="card">
+        <h3>CSE 220: Systems Fundamentals I</h3>
+        <p class="term">Fall 2026</p>
+        <p>MIPS assembly, data representation, the datapath, and pipelining.</p>
+        <a href="#" aria-label="CSE 220 course page">CSE 220 course page</a>
+      </article>
+      <article class="card">
+        <h3>CSE/ISE 337: Scripting Languages</h3>
+        <p class="term">Fall 2026</p>
+        <p>Python, Bash, awk and sed, pandas and NumPy, and machine-learning basics.</p>
+        <a href="#" aria-label="CSE 337 course page">CSE 337 course page</a>
+      </article>
+      <article class="card">
+        <h3>Other courses</h3>
+        <p class="term">TODO</p>
+        <p>Add Programming Languages, Compiler Construction, SE 416 or HPC for Data Science here, each with its own description and link, or delete this card.</p>
+      </article>
     </div>
+  </section>
 
-    <!-- RESEARCH -->
+  <section id="research">
     <h2>Research Interests</h2>
-    <div class="card">
-        <span class="tag">High Performance Computing</span>
-        <span class="tag">Compilers for Machine Learning</span>
-        <span class="tag">Operations research (OR)</span>
-        <span class="tag">Stencil Computation</span>
-        <span class="tag">AI Systems</span>
-    </div>
+    <ul class="tags">
+      <li>High performance computing</li>
+      <li>Compilers for machine learning</li>
+      <li>LLVM / MLIR</li>
+      <li>Parallel programming models</li>
+      <li>Stencil computation</li>
+      <li>AI systems</li>
+      <li>Operations research</li>
+    </ul>
+    <!-- TODO: add a short "Selected publications" list here, or link to Google Scholar below. -->
+  </section>
 
-    <!-- LINKS -->
-    <h2>Links</h2>
-    <div class="card">
-        <p>
-            <a href="https://github.com/yourusername" target="_blank">GitHub</a> <br>
-            <a href="https://scholar.google.com" target="_blank">Google Scholar</a> <br>
-            <a href="https://linkedin.com" target="_blank">LinkedIn</a>
-        </p>
-    </div>
+  <section id="contact">
+    <h2>Contact and Links</h2>
+    <ul class="links">
+      <!-- TODO: replace every placeholder below with your real details. -->
+      <li>Email: <a href="mailto:YOUR.EMAIL@stonybrook.edu">YOUR.EMAIL@stonybrook.edu</a></li>
+      <li>Office and hours: TODO building, room, and office hours</li>
+      <li><a href="https://github.com/YOUR-GITHUB-USERNAME">GitHub</a></li>
+      <li><a href="https://scholar.google.com/citations?user=YOUR-SCHOLAR-ID">Google Scholar</a></li>
+      <li><a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID">LinkedIn</a></li>
+      <li><a href="cv.pdf">Curriculum vitae (PDF)</a></li>
+    </ul>
+  </section>
 
-</div>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Abid M. Malik. Department of Computer Science, Stony Brook University.</div>
+</footer>
 
 </body>
 </html>
